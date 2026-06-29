@@ -1,4 +1,4 @@
-# 
+# Élite deribit trading bot plugins for Mac OS | Premium deribit trading bot plugins for PC Windows. Featuring trading de contrats à terme and stratégie de retour à la moyenne — optimized for maximum performance.
 
 
 
